@@ -3,6 +3,7 @@
 1. Langkah pertama adalah mendownload CodeIgniter versi 4 melalui browser, kemudian exstract file lalu pindahkan ke dalam folder kita "form_login" di dalam htdocs.Kemudian untuk menjalankan gunakan perintah **php spark serve** pada terminal/cmd.
 
 <img width="960" alt="5" src="https://user-images.githubusercontent.com/62325707/87146358-0a9b6480-c2d5-11ea-85a1-70f649408fdc.png">
+
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/62325707/87147439-dde84c80-c2d6-11ea-992e-f01a4d2b8a13.png">
 
 
@@ -14,12 +15,14 @@
 3. Langkah berikutnya adalah membuat database dengan tabel **user** pada sqlyog yang terdiri dari id, email, dan password.
 
 <img width="960" alt="3" src="https://user-images.githubusercontent.com/62325707/87146444-2868c980-c2d5-11ea-8eab-8acc98ed732d.png">
+
 <img width="960" alt="4" src="https://user-images.githubusercontent.com/62325707/87146451-2acb2380-c2d5-11ea-81ef-f821036d2e44.png">
 
 4. Kemudian tarik folder form_login ke **Visual Studio Code** untuk mendesain form login yang akan kita buat.
 
 
 <img width="960" alt="5" src="https://user-images.githubusercontent.com/62325707/87146358-0a9b6480-c2d5-11ea-85a1-70f649408fdc.png">
+
 <img width="960" alt="6" src="https://user-images.githubusercontent.com/62325707/87146369-0d965500-c2d5-11ea-8985-1e1c667346b4.png">
 
 5. Selanjutnya bila sudah kita membuka browser dan mengetikan URL login form kita **'http://localhost/form_login/public/**, lalu tampilannya sebagai berikut :
@@ -38,6 +41,7 @@
 8. Selanjutnya apabila kita belum memiliki akun, kita bisa register untuk membuat akun dengan mengisi data yang terdiri dari Nama Depan, Nama Belakang, Email, dan Password.
 
 <img width="960" alt="9" src="https://user-images.githubusercontent.com/62325707/87146388-12f39f80-c2d5-11ea-9f9a-19b71ddd3fd0.png">
+
 <img width="960" alt="10" src="https://user-images.githubusercontent.com/62325707/87146392-1424cc80-c2d5-11ea-97e3-8244e47de49d.png">
 
 
